@@ -34,9 +34,9 @@
           },
           "codeString" : "nb"
         },
-        "purpose" : "For å registrere tidligere kreft i forbindelse med prosjektet Strukturert kreftjournal.",
+        "purpose" : "For å registrere tidligere kreftsykdom i forbindelse med prosjektet Strukturert kreftjournal.",
         "keywords" : [ "kreft, onkologi" ],
-        "use" : "Brukes for å registrere tidligere kreft i forbindelse med prosjektet Strukturert kreftjournal.\n\nSmåtemplatet kan benyttes utenfor Strukturert kreftjournal hvor det lagres data om tidligere kreft.",
+        "use" : "Brukes for å registrere tidligere kreftsykdom i forbindelse med prosjektet Strukturert kreftjournal.\n\nSmåtemplatet kan benyttes utenfor Strukturert kreftjournal hvor det lagres data om tidligere kreft.\n\nEksempler på bruk:\nUtredning ben- og bløtvevssvulst ONK",
         "misuse" : "",
         "originalResourceUri" : { },
         "otherDetails" : { }
