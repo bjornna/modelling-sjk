@@ -22,8 +22,8 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "dfe24e548b4190a5113d496febc2184a",
-      "PARENT:MD5-CAM-1.0.1" : "89470078C0364ACBA5B6A5F286E56C79",
+      "MD5-CAM-1.0.1" : "6cac84626636f30aa10f0e62a1a6cda3",
+      "PARENT:MD5-CAM-1.0.1" : "36AB7D4555C1BE62F46628C1AF3E79A3",
       "sem_ver" : "1.1.1",
       "build_uid" : ""
     },
@@ -258,17 +258,11 @@
                     "includedExternalTerminologyCodes" : [ {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "399374009",
-                      "value" : "Metastase i regionale lymfeknuter",
-                      "translations" : {
-                        "nb" : "Metastase i regionale lymfeknuter"
-                      }
+                      "value" : "Metastase i regionale lymfeknuter"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "128462008",
-                      "value" : "Metastase",
-                      "translations" : {
-                        "nb" : "Metastase"
-                      }
+                      "value" : "Metastase"
                     } ]
                   } ]
                 } ],
@@ -303,17 +297,11 @@
                     "includedExternalTerminologyCodes" : [ {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "410674003",
-                      "value" : "Regional",
-                      "translations" : {
-                        "nb" : "Regional"
-                      }
+                      "value" : "Regional"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "261007001",
-                      "value" : "Fjern",
-                      "translations" : {
-                        "nb" : "Fjern"
-                      }
+                      "value" : "Fjern"
                     } ]
                   } ]
                 } ],
@@ -354,103 +342,83 @@
                     "includedExternalTerminologyCodes" : [ {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "39607008",
-                      "value" : "Lunge",
-                      "translations" : { }
+                      "value" : "Lunge"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "113192009",
-                      "value" : "Skjelett",
-                      "translations" : { }
+                      "value" : "Skjelett"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "21483005",
-                      "value" : "CNS (sentralnervesystemet)",
-                      "translations" : { }
+                      "value" : "CNS (sentralnervesystemet)"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "59441001",
-                      "value" : "Lymfeknuter",
-                      "translations" : { }
+                      "value" : "Lymfeknuter"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "68171009",
-                      "value" : "Aksillær lymfeknute",
-                      "translations" : { }
+                      "value" : "Aksillær lymfeknute"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "10200004",
-                      "value" : "Lever",
-                      "translations" : { }
+                      "value" : "Lever"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "87784001",
-                      "value" : "Bløtvev",
-                      "translations" : { }
+                      "value" : "Bløtvev"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "82849001",
-                      "value" : "Retroperitoneum",
-                      "translations" : { }
+                      "value" : "Retroperitoneum"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "15425007",
-                      "value" : "Peritoneum",
-                      "translations" : { }
+                      "value" : "Peritoneum"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "33840008",
-                      "value" : "Periosteum",
-                      "translations" : { }
+                      "value" : "Periosteum"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "699602007",
-                      "value" : "Abdominale organer annet enn lever",
-                      "translations" : { }
+                      "value" : "Abdominale organer annet enn lever"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "12738006",
-                      "value" : "Hjerne",
-                      "translations" : { }
+                      "value" : "Hjerne"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "14016003",
-                      "value" : "Benmarg",
-                      "translations" : { }
+                      "value" : "Benmarg"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "39937001",
-                      "value" : "Hud",
-                      "translations" : { }
+                      "value" : "Hud"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "71616004",
-                      "value" : "Muskulatur",
-                      "translations" : { }
+                      "value" : "Muskulatur"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "3120008",
-                      "value" : "Pleura",
-                      "translations" : { }
+                      "value" : "Pleura"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "113276009",
-                      "value" : "Tarm",
-                      "translations" : { }
+                      "value" : "Tarm"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "69695003",
-                      "value" : "Magesekk",
-                      "translations" : { }
+                      "value" : "Magesekk"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "431938005",
-                      "value" : "Urinveier",
-                      "translations" : { }
+                      "value" : "Urinveier"
                     }, {
                       "terminologyId" : "SNOMED-CT",
                       "code" : "74964007",
-                      "value" : "Annet",
-                      "translations" : { }
+                      "value" : "Annet"
                     } ]
                   } ]
                 } ],
@@ -979,7 +947,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "235D9CDE069C2AEF58B46A00190C05F8",
+        "PARENT:MD5-CAM-1.0.1" : "37f50f4783141069bd72acab752a969b",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -1191,150 +1159,87 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "39607008",
-                    "value" : "Lunge",
-                    "translations" : {
-                      "nb" : "Lunge"
-                    }
+                    "value" : "Lunge"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "113192009",
-                    "value" : "Skjelett",
-                    "translations" : {
-                      "nb" : "Skjelett"
-                    }
+                    "value" : "Skjelett"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "21483005",
-                    "value" : "CNS (sentralnervesystemet)",
-                    "translations" : {
-                      "nb" : "CNS (sentralnervesystemet)"
-                    }
+                    "value" : "CNS (sentralnervesystemet)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "59441001",
-                    "value" : "Lymfeknuter",
-                    "translations" : {
-                      "nb" : "Lymfeknuter"
-                    }
+                    "value" : "Lymfeknuter"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "68171009",
-                    "value" : "Aksillær lymfeknute",
-                    "translations" : {
-                      "nb" : "Aksillær lymfeknute"
-                    }
+                    "value" : "Aksillær lymfeknute"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "10200004",
-                    "value" : "Lever",
-                    "translations" : {
-                      "nb" : "Lever"
-                    }
+                    "value" : "Lever"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "87784001",
-                    "value" : "Bløtvev",
-                    "translations" : {
-                      "nb" : "Bløtvev"
-                    }
+                    "value" : "Bløtvev"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "82849001",
-                    "value" : "Retroperitoneum",
-                    "translations" : {
-                      "nb" : "Retroperitoneum"
-                    }
+                    "value" : "Retroperitoneum"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "15425007",
-                    "value" : "Peritoneum",
-                    "translations" : {
-                      "nb" : "Peritoneum"
-                    }
+                    "value" : "Peritoneum"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "33840008",
-                    "value" : "Periosteum",
-                    "translations" : {
-                      "nb" : "Periosteum"
-                    }
+                    "value" : "Periosteum"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "699602007",
-                    "value" : "Abdominale organer annet enn lever",
-                    "translations" : {
-                      "nb" : "Abdominale organer annet enn lever"
-                    }
+                    "value" : "Abdominale organer annet enn lever"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "12738006",
-                    "value" : "Hjerne",
-                    "translations" : {
-                      "nb" : "Hjerne"
-                    }
+                    "value" : "Hjerne"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "14016003",
-                    "value" : "Benmarg",
-                    "translations" : {
-                      "nb" : "Benmarg"
-                    }
+                    "value" : "Benmarg"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "12738006",
-                    "value" : "Hjerne",
-                    "translations" : {
-                      "nb" : "Hjerne"
-                    }
+                    "value" : "Hjerne"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "39937001",
-                    "value" : "Hud",
-                    "translations" : {
-                      "nb" : "Hud"
-                    }
+                    "value" : "Hud"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "71616004",
-                    "value" : "Muskulatur",
-                    "translations" : {
-                      "nb" : "Muskulatur"
-                    }
+                    "value" : "Muskulatur"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3120008",
-                    "value" : "Pleura",
-                    "translations" : {
-                      "nb" : "Pleura"
-                    }
+                    "value" : "Pleura"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "113276009",
-                    "value" : "Tarm",
-                    "translations" : {
-                      "nb" : "Tarm"
-                    }
+                    "value" : "Tarm"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "69695003",
-                    "value" : "Magesekk",
-                    "translations" : {
-                      "nb" : "Magesekk"
-                    }
+                    "value" : "Magesekk"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "431938005",
-                    "value" : "Urinveier",
-                    "translations" : {
-                      "nb" : "Urinveier"
-                    }
+                    "value" : "Urinveier"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "74964007",
-                    "value" : "Annet",
-                    "translations" : {
-                      "nb" : "Annet"
-                    }
+                    "value" : "Annet"
                   } ]
                 } ]
               } ],
@@ -2005,17 +1910,11 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "128462008",
-                    "value" : "Metastatic malignant neoplasm (disorder)",
-                    "translations" : {
-                      "nb" : "Metastatic malignant neoplasm (disorder)"
-                    }
+                    "value" : "Metastatic malignant neoplasm (disorder)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "399374009",
-                    "value" : "Regional lymph node metastasis present (finding)",
-                    "translations" : {
-                      "nb" : "Regional lymph node metastasis present (finding)"
-                    }
+                    "value" : "Regional lymph node metastasis present (finding)"
                   } ]
                 } ]
               } ],
@@ -2076,59 +1975,35 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "58147004",
-                    "value" : "Klinisk vurdering",
-                    "translations" : {
-                      "nb" : "Klinisk vurdering"
-                    }
+                    "value" : "Klinisk vurdering"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "113011001",
-                    "value" : "Palpasjon",
-                    "translations" : {
-                      "nb" : "Palpasjon"
-                    }
+                    "value" : "Palpasjon"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "363679005",
-                    "value" : "Bildediagnostikk",
-                    "translations" : {
-                      "nb" : "Bildediagnostikk"
-                    }
+                    "value" : "Bildediagnostikk"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "116147009",
-                    "value" : "Cytologi",
-                    "translations" : {
-                      "nb" : "Cytologi"
-                    }
+                    "value" : "Cytologi"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "86273004",
-                    "value" : "Biopsi",
-                    "translations" : {
-                      "nb" : "Biopsi"
-                    }
+                    "value" : "Biopsi"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "65801008",
-                    "value" : "Reseksjon",
-                    "translations" : {
-                      "nb" : "Reseksjon"
-                    }
+                    "value" : "Reseksjon"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "74964007",
-                    "value" : "Annet",
-                    "translations" : {
-                      "nb" : "Annet"
-                    }
+                    "value" : "Annet"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "69466000",
-                    "value" : "Ukjent",
-                    "translations" : {
-                      "nb" : "Ukjent"
-                    }
+                    "value" : "Ukjent"
                   } ]
                 } ]
               } ],
