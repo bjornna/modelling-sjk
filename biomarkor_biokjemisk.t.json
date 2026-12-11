@@ -8,7 +8,7 @@
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
-      "codeString" : "unmanaged"
+      "codeString" : "rejected"
     },
     "ipAcknowledgements" : { },
     "references" : { },
@@ -19,7 +19,7 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "32474ecf33271b3e6f7e076f71db1b9f",
+      "MD5-CAM-1.0.1" : "9db5f101eaf8cdebf53bc743e1bf5f5b",
       "PARENT:MD5-CAM-1.0.1" : "BBF73E0FED520D54F220CBFE141E0A5A",
       "sem_ver" : "0.2.1",
       "build_uid" : ""
@@ -268,8 +268,7 @@
                             "includedExternalTerminologyCodes" : [ {
                               "terminologyId" : "SNOMED-CT",
                               "code" : "9336009",
-                              "value" : "Kjemisk analyse (kvalitativ og kvantativ)",
-                              "translations" : { }
+                              "value" : "Kjemisk analyse (kvalitativ og kvantativ)"
                             } ]
                           } ]
                         } ],
@@ -342,8 +341,7 @@
                             "includedExternalTerminologyCodes" : [ {
                               "terminologyId" : "SNOMED-CT",
                               "code" : "714797009",
-                              "value" : "Histology",
-                              "translations" : { }
+                              "value" : "Histology"
                             } ]
                           } ]
                         } ],
@@ -870,7 +868,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "8ccad6c7-01ee-3667-a25d-cb10d2ba08f7",
+  "buildUid" : "942d2da5-3181-3ed8-875a-1b25e82dbf03",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
@@ -1123,31 +1121,19 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "119297000",
-                    "value" : "Blodprøve",
-                    "translations" : {
-                      "nb" : "Blodprøve"
-                    }
+                    "value" : "Blodprøve"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "258450006",
-                    "value" : "Spinalvæskeprøve",
-                    "translations" : {
-                      "nb" : "Spinalvæskeprøve"
-                    }
+                    "value" : "Spinalvæskeprøve"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "119376003",
-                    "value" : "Vevsprøve",
-                    "translations" : {
-                      "nb" : "Vevsprøve"
-                    }
+                    "value" : "Vevsprøve"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "119359002",
-                    "value" : "Benmargsprøve",
-                    "translations" : {
-                      "nb" : "Benmargsprøve"
-                    }
+                    "value" : "Benmargsprøve"
                   } ]
                 } ]
               } ],
@@ -1258,31 +1244,19 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "82078001",
-                    "value" : "Blodprøvetaking",
-                    "translations" : {
-                      "nb" : "Blodprøvetaking"
-                    }
+                    "value" : "Blodprøvetaking"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "277762005",
-                    "value" : "Spinalpunksjon",
-                    "translations" : {
-                      "nb" : "Spinalpunksjon"
-                    }
+                    "value" : "Spinalpunksjon"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "86273004",
-                    "value" : "Biopsi",
-                    "translations" : {
-                      "nb" : "Biopsi"
-                    }
+                    "value" : "Biopsi"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "14766002",
-                    "value" : "Aspirasjon",
-                    "translations" : {
-                      "nb" : "Aspirasjon"
-                    }
+                    "value" : "Aspirasjon"
                   } ]
                 } ]
               } ],
@@ -1630,7 +1604,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "235D9CDE069C2AEF58B46A00190C05F8",
+        "PARENT:MD5-CAM-1.0.1" : "37f50f4783141069bd72acab752a969b",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -3105,10 +3079,7 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "NLK",
                     "code" : "x",
-                    "value" : "x",
-                    "translations" : {
-                      "nb" : "x"
-                    }
+                    "value" : "x"
                   } ]
                 } ]
               } ],
@@ -3189,23 +3160,19 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "260385009",
-                    "value" : "Negativt",
-                    "translations" : { }
+                    "value" : "Negativt"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "10828004",
-                    "value" : "Positivt",
-                    "translations" : { }
+                    "value" : "Positivt"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "419984006",
-                    "value" : "Inkonklusiv",
-                    "translations" : { }
+                    "value" : "Inkonklusiv"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "385660001",
-                    "value" : "Ikke utført",
-                    "translations" : { }
+                    "value" : "Ikke utført"
                   } ]
                 } ]
               } ],
