@@ -8,7 +8,7 @@
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
-      "codeString" : "unmanaged"
+      "codeString" : "deprecated"
     },
     "ipAcknowledgements" : { },
     "references" : { },
@@ -724,7 +724,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "c3afe34b-fdf2-3681-80cf-7dcca6960bd8",
+  "buildUid" : "d6a77c19-5cd7-394d-8e8b-358cc909c555",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
