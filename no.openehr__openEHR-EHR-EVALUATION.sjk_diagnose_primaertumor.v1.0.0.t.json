@@ -19,7 +19,7 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "fea7659522d243329e3d60f7431ea317",
+      "MD5-CAM-1.0.1" : "e13ab0f106cb73b3a6090e38a4d43a80",
       "PARENT:MD5-CAM-1.0.1" : "E7D2CBE63256A27215D368CB0FCC3960",
       "sem_ver" : "26.0.0",
       "build_uid" : ""
@@ -759,7 +759,7 @@
         "original_publisher" : "openEHR Foundation",
         "custodian_namespace" : "org.openehr",
         "MD5-CAM-1.0.1" : "431c74b4364223a736fe23d2b494b51a",
-        "PARENT:MD5-CAM-1.0.1" : "36AB7D4555C1BE62F46628C1AF3E79A3"
+        "PARENT:MD5-CAM-1.0.1" : "808AFCC062571B42A5906F63A364C731"
       },
       "details" : {
         "de" : {
@@ -1159,47 +1159,6 @@
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
-              "nodeId" : "at0080.1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "nodeId" : "at0081.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_CODED_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ {
-                    "@type" : "C_ATTRIBUTE",
-                    "rmAttributeName" : "defining_code",
-                    "children" : [ {
-                      "@type" : "C_TERMINOLOGY_CODE",
-                      "rmTypeName" : "TERMINOLOGY_CODE",
-                      "occurrences" : "0..1",
-                      "terminologyId" : {
-                        "value" : "SNOMED-CT"
-                      },
-                      "constraint" : [ ],
-                      "selectedTerminologies" : [ "SNOMED-CT" ],
-                      "includedExternalTerminologyCodes" : [ {
-                        "terminologyId" : "SNOMED-CT",
-                        "code" : "55342001",
-                        "value" : "Neoplastisk sykdom"
-                      } ]
-                    } ]
-                  } ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..0",
               "nodeId" : "at0072.1",
               "attributes" : [ ],
               "attributeTuples" : [ ]
@@ -1555,13 +1514,6 @@
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.9",
             "description" : ""
-          },
-          "at0081.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0081.1",
-            "text" : "Kategori",
-            "description" : "En overordnet gruppering for problemet eller diagnosen som er identifisert i  \"Problem-/diagnosenavn\".",
-            "comment" : "Designkommentar: Designkommentar_\nDenne skal ikke vises i skjermbildet, men settes skjult slik at man får et element for å kategorisere neoplastiske sykdommer."
           }
         },
         "sv" : {
@@ -1768,20 +1720,6 @@
           }
         },
         "zh-cn" : {
-          "at0043.6" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
-          },
-          "at0043.5" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
-          },
           "ac0.9" : {
             "@type" : "ARCHETYPE_TERM",
             "text" : "*(Synthesized) (en)",
@@ -7128,7 +7066,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "63505D48231A413C1E517A30F3F53A4D",
+        "PARENT:MD5-CAM-1.0.1" : "ACC270A416E5CC83F434D45833C039EB",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -7795,443 +7733,10 @@
           }
         },
         "fi" : { },
-        "sv" : {
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Anatomisk position",
-            "description" : "Anatomisk position på kroppen där symtomet eller tecknet rapporterats.",
-            "comment" : "Det här fältet kan repeteras, förekomst 0.. *, för att tillåta att flera anatomiska positioner kan anges separat i en template, om så önskas. Detta möjliggör dokumentation av kliniska användningsfall där ett symtom eller tecken kan förekomma på flera ställen samtidigt eller för att identifiera både start- och slutpunkter för en utstrålande smärta, samtidigt som andra aspekter som svårighetsgrad och varaktighet är identiska.\r\nOm kraven för att registrera anatomiska positioner kan genereras automatiskt av vissa IT-system, eller om dokumentationskraven för lokalisationen är mer komplex, som att ange den relativa lokalisationen, använd då arketyperna CLUSTER.anatomical_location eller CLUSTER.relative_location inom fältet SLOT för \"Strukturerad anatomisk position\" i den här arketypen.\r\n\r\nOm den anatomiska positionen ingår i \"Namnet på symtomet eller tecknet\" genom prekoordinerade koder blir det här fältet överflödigt. \r\nOm den anatomiska positionen beskrivs i fältet SLOT för \"Strukturerad anatomisk position\", är det inte tillåtet att använda detta fält. Dokumentera alltså endast i \"Anatomisk position\" ELLER i \"Strukturerad anatomisk position\", inte i båda fälten.\r\n\r\n"
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Förekomst",
-            "description" : "Förekomsten av det angivna symtomet eller tecknet."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episod debut",
-            "description" : "Debut för denna episod av symtomet eller tecknet.",
-            "comment" : "Även om partiella datum är tillåtna, kan det exakta datumet och tiden för debuten registreras, om så är lämpligt. Om detta symptom eller tecken upplevs för första gången eller återkommer, används detta datum för att representera början av denna episod. Om detta symptom eller tecken pågår kan detta datafält vara överflödigt om det har registrerats tidigare.\r\n\r\n"
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Påverkan",
-            "description" : "Beskrivning av vilken påverkan detta symptom eller tecken medför.",
-            "comment" : "Vid bedömningen av påverkan kan olika faktorer ingå som symtomets svårighetsgrad, varaktighet och frekvens samt typen av påverkan inklusive, men inte begränsat till, funktionell, social och emotionell påverkan. Förekomster av detta datafält är inställt på 0..*, vilket tillåter att flera typer av påverkan kan separeras i en template, om så önskas. Exempel på funktionell påverkan av en hörselnedsättning kan vara: \"Hörselsvårigheter i tyst miljö\", \"Svårigheter att höra TV eller radio\", \"Svårigheter att höra gruppsamtal\" och \"Svårigheter att höra i telefon\". \r\n\r\n"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Upphävande faktor",
-            "description" : "Detaljer om specificerade faktorer som är associerat med att symtom eller tecken försvinner.",
-            "comment" : "Exempelvis att upprätt hållning stoppar halsbrännan eller at en vilopaus upphäver krampsmärta i vaderna (claudicatio)."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Upphörande datum/tid",
-            "description" : "Tidpunkten för denna episod när av symtom eller tecken har upphört.",
-            "comment" : "Om \"Datum och tidpunkt för start\" och \"Varaktighet\" har använts i systemen, kan detta datafält beräknas eller alternativt betraktas som överflödigt. \r\nPartiella datum och tidsuppgifter är tillåtna, men om det är möjligt och lämpligt kan exakt datum och tid registreras för symtomfrihet."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Beskrivning",
-            "description" : "Sammanfattande beskrivning av rapporterat symtom eller tecken."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Episodens längd",
-            "description" : "Varaktigheten av denna episod av symtomet eller tecknet sedan första början.",
-            "comment" : "Om \"Datum/tid för start\" och \"Datum/tid för stopp\" används i IT-system, kan detta datafält beräknas, eller alternativt betraktas som överflödigt i detta scenario. Textdatatypen används för att fånga förinställda varaktighetsintervall som 0-7 dagar, 1-2 veckor, 2 veckor eller mer.\r\n\r\n\r\n"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Stegvis utveckling",
-            "description" : "Beskrivning av den stegvisa utvecklingen av symtom eller tecken vid tidpunkten för rapportering.",
-            "comment" : "Förekomster av detta dataelement är satt till 0..* för att tillåta flera typer av utveckling och kan separeras i en template om så önskas, till exempel svårighetsgrad eller frekvens. Datatypen Text läggs till som ett alternativ för att stödja andra skalor än de som ingår i arketypen.\r\n\r\n\r\n"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Svårighetsgrad",
-            "description" : "Gruppering som ger en övergripande bild av svårighetsgraden av symtom eller tecken.",
-            "comment" : "Att göra en gradering som mild, måttlig eller svår på ett sådant sätt som är tillämpligt på flera symtom eller tecken samt utformas dem så att flera användare kan tolka och registrera dem på ett konsekvent sätt, är inte lätt. Vissa organisationer utökar alternativen ytterligare genom att inkludera fler steg som \"Obetydlig\" och \"Mycket allvarlig\" och/eller \"Mild-måttlig\" och \"Måttlig-Svår\", vilket ökar definitionssvårigheterna och kan också försämra tillförlitligheten mellan olika bedömare. Användning av \"Livshotande\" och \"Dödlig\" betraktas också ofta som en del av denna skala, även om det mer speglar ett resultat snarare än en en svårighetsgrad. Mot denna bakgrund är det att föredra att hålla sig till en kortare men väldefinierad lista som skalan med mild/måttlig/svår erbjuder. Möjligheten kvarstår dock att kunna inkludera ytterligare värden i detta datafält i en template."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Symtom och tecken",
-            "description" : "Rapporterat symtom eller observerat tecken på fysisk eller psykisk påverkan hos en individ."
-          }
-        },
+        "sv" : { },
         "pt-br" : { },
-        "nl" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and onset of the symptom or sign.(en)"
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: onset of another symptom; lying down; or walking up a hill.(en)"
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign.(en)"
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "*Body site(en)",
-            "description" : "*Simple body site where the symptom or sign was reported.(en)",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple body sites to be separated out in a template if desired. This allows for representation of clinical scenarios where a symptom or sign needs to be recorded in multiple locations or identifying both the originating and distal site in pain radiation, but where all of the other attributes such as impact and duration are identical. If the requirements for recording the body site are determined at run-time by the application or require more complex modelling such as relative locations then use the CLUSTER.anatomical_location or CLUSTER.relative_location within the Detailed anatomical location' SLOT in this archetype. \r\nIf the anatomical location is included in the Symptom name via precoordinated codes, this data element becomes redundant. If the anatomical location is recorded using the 'Structured body site' SLOT, then use of this data element is not allowed - record only the simple 'Body site' OR 'Structured body site', but not both.(en)"
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: upright posture; or resting.(en)"
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episodebegin",
-            "description" : "Het begin van deze episode van het symptoom of het teken.",
-            "comment" : "Hoewel gedeeltelijke datums toegestaan zijn, kunnen exacte datum en tijd van het begin worden vastgelegd, indien gepast. Als dit symptoom of teken voor de eerste keer ervaren wordt, of opnieuw optreedt, wordt deze datum gebruikt om het begin van deze episode weer te geven. Als het symptoom of het teken langer bestaat, kan dit dataelement redundant zijn, als het eerder al is vastgelegd."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "*Impact(en)",
-            "description" : "*Description of the impact of this symptom or sign.(en)",
-            "comment" : "*Assessment of impact could consider the severity, duration and frequency of the symptom as well as the type of impact including, but not limited to, functional, social and emotional impact. Occurrences of this data element are set to 0..* to allow multiple types of impact to be separated out in a template if desired. Examples for functional impact from hearing loss may include: 'Difficulty Hearing in Quiet Environment'; 'Difficulty Hearing the TV or Radio'; 'Difficulty Hearing Group Conversation'; and 'Difficulty Hearing on Phone'.(en)"
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "*Description of previous episodes(en)",
-            "description" : "*Narrative description of any or all previous episodes.(en)",
-            "comment" : "*For example: frequency/periodicity - per hour, day, week, month, year; and regularity. May include a comparison to this episode.(en)"
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "*Episode description(en)",
-            "description" : "*Narrative description about the course of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: a text description of the immediate onset of the symptom, activities that worsened or relieved the symptom, whether it is improving or worsening and how it resolved over weeks.(en)"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "*Resolving factor(en)",
-            "description" : "*Details about specified factors that are associated with the resolution of the symptom or sign.(en)",
-            "comment" : "*For example: upright posture stops heartburn; or resting stops claudication.(en)"
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the modifying factor.(en)",
-            "comment" : "*Examples of modifying factor: lying on multiple pillows, eating or administration of a specific medication.(en)"
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "*Nadir(en)",
-            "description" : "*Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact.(en)",
-            "comment" : "*For example: the date when neurological signs in Guillain-Barre disease was at its worst.(en)"
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "*Character(en)",
-            "description" : "*Word or short phrase describing the nature of the symptom or sign.(en)",
-            "comment" : "*For example: pain could be described as 'gnawing', 'burning', or 'like an electric shock'; a headache could be 'throbbing' or 'constant'. Coding with an external terminology is preferred, where possible.(en)"
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "*Resolution date/time(en)",
-            "description" : "*The timing of the cessation of this episode of the symptom or sign.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Duration' are used in systems, this data element may be calculated, or alternatively, considered redundant. While partial dates are permitted, the exact date and time of resolution can be recorded, if appropriate.(en)"
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "*Onset timing(en)",
-            "description" : "*Timing of the onset and development of the symptom or sign.(en)",
-            "comment" : "*The type of the onset can be coded with a terminology, if desired. For example: gradual; or sudden.(en)"
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "*Precipitating factor(en)",
-            "description" : "*Details about specified factors that are associated with the precipitation of the symptom or sign.(en)",
-            "comment" : "*For example: lying down leads to heartburn; or walking up a hill leads to claudication.(en)"
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "*Pattern(en)",
-            "description" : "*Narrative description about the pattern of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: pain could be described as constant or intermittent.(en)"
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "*Episode duration(en)",
-            "description" : "*The duration of this episode of the symptom or sign since initial onset.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Date/time of resolution' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. The text data type is used for recording preset duration intervals such as '0-7 days, 1-2 weeks, 2 weeks or more'.(en)"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Beloop",
-            "description" : "Beloop van het symptoom op het moment van verslaglegging.",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple types of progression to be separated out in a template if desired - for example, severity or frequency. The Text data type is added as an option, to support other value sets than the ones included in the archetype.(en)"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "*Severity category(en)",
-            "description" : "*Category representing the overall severity of the symptom or sign.(en)",
-            "comment" : "*Defining values such as mild, moderate or severe in such a way that is applicable to multiple symptoms or signs plus allows multiple users to interpret and record them consistently is not easy. Some organisations extend the value set further with inclusion of additional values such as 'Trivial' and 'Very severe', and/or 'Mild-Moderate' and 'Moderate-Severe', adds to the definitional difficulty and may also worsen inter-recorder reliability issues. Use of 'Life-threatening' and 'Fatal' is also often considered as part of this value set, although from a pure point of view it may actually reflect an outcome rather than a severity. In view of the above, keeping to a well-defined but smaller list is preferred and so the mild/moderate/severe value set is offered, however the choice of other text allows for other value sets to be included at this data element in a template.(en)"
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Naam van het symptoom",
-            "description" : "De naam van het vastgelegde symptoom",
-            "comment" : "*Symptom name should be coded with a terminology, where possible.(en)"
-          }
-        },
-        "ca" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i l'aparició del símptoma o signe."
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: l'aparició d'altre símptoma; tombar-se, o pujar un turó."
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i la resolució del símptoma o signe."
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Zona del cos",
-            "description" : "Zona particular del cos on s'ha notificat el símptoma o signe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples zones del cos en una plantilla si així es vol. Això permet la representació de situacions clíniques on un símptoma o signe s’hagi de registrar en múltiples ubicacions o per a identificar tant la zona d’origen com la zona distal de la radiació del dolor quan tots els altres aspectes com l’impacte i la duració són idèntics. Si els requisits per a registrar la zona del cos es determinen durant el temps d’execució mitjançant l’aplicació o requereixen un modelatge més complex, com ubicacions relatives, aleshores s’ha d’utilitzar CLUSTER.anatomical_location o CLUSTER.relative_location dins del SLOT «Ubicació anatòmica precisa» d’aquest arquetip.\r\nSi la ubicació anatòmica està inclosa en el Nom del símptoma mitjançant codis precoordinats, aquest element de dades esdevé redundant. Si la ubicació anatòmica es registra utilitzant el SLOT «Zona estructurada del cos», aleshores l’ús d’aquest element de dades no està permès – registrar només la «Zona particular del cos» O la «Zona estructurada del cos», però no ambdues."
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: mantindre una postura dreta o reposar."
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Circumstancialitat",
-            "description" : "Categoria d’aquest episodi per al símptoma o signe identificat."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Aparició de l’episodi",
-            "description" : "L’aparició del símptoma o signe d’aquest episodi.",
-            "comment" : "Encara que les dates parcials estan permeses, la data i hora exactes de l’aparició es poden registrar si fos necessari. Si s’experimenta aquest símptoma o signe per primera vegada o és una reaparició, aquesta data s’utilitza per a representar l’aparició d’aquest episodi. Si aquest símptoma o signe està en curs, aquest element de dades pot ser redundant si s’ha registrat amb anterioritat."
-          },
-          "at0196.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0196",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Impacte",
-            "description" : "Descripció de l'impacte d'aquest símptoma o signe.",
-            "comment" : "L'avaluació de l'impacte pot considerar la severitat, duració i freqüència del símptoma, així com el tipus d'impacte, incloent-hi, però no limitat a l'impacte funcional, social i emocional. Els esdeveniments d'aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples tipus d'impactes en una plantilla si així es vol. Exemples d’un impacte funcional originats per la pèrdua d'escolta poden incloure: «Dificultat per a Escoltar en un Ambient Tranquil», «Dificultat per a Escoltar la Televisió o la Ràdio»; «Dificultat per a Escoltar una Conversació de Grup»; i «Dificultat per a Escoltar quan es parla per Telèfon»."
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "Descripció d'episodis anteriors",
-            "description" : "Informació descriptiva de qualsevol o tots els episodis anterior.",
-            "comment" : "Per exemple: freqüència/periodicitat - per hora, dia, setmana, mes, any; i regularitat. Pot incloure una comparació amb aquest episodi."
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "Descripció de l'episodi",
-            "description" : "Informació descriptiva sobre el curs del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: una descripció d’un text sobre l’aparició immediata del símptoma, activitats que agreujaren o alleugeraren el símptoma, si està millorant o agreujant, i com es resolgué al llarg de les setmanes."
-          },
-          "at0017.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Efecte",
-            "description" : "Efecte percebut del factor de modificació en el símptoma o signe."
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Factor resolutiu",
-            "description" : "Dades sobre els factors específics associats amb la resolució del símptoma o signe.",
-            "comment" : "Per exemple: mantindre una postura dreta deté la cremor d'estómac, o reposar deté la claudicació."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Factor de modificació",
-            "description" : "Dada sobre com un factor específic afecta el símptoma o signe identificat durant aquest episodi."
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Factor",
-            "description" : "Nom del factor de modificació.",
-            "comment" : "Exemples de factors de modificació: gitar-se damunt de múltiples coixins, menjar o l’administració d’una medicació específica."
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "Nadir",
-            "description" : "Data/hora quan un símptoma o signe monofàsic i progressiu arribà a la seva intensitat o impacte funcional màxims.",
-            "comment" : "Per exemple: la data quan els signes neurològics de la malaltia de Guillain-Barré estaven en el moment de major intensitat."
-          },
-          "at0056.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0056",
-            "text" : "Informació",
-            "description" : "Informació descriptiva de l'efecte del factor de modificació en el símptoma o signe."
-          },
-          "at0031.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Nombre dels episodis anteriors",
-            "description" : "El nombre de vegades que aquest símptoma o signe ha ocorregut prèviament."
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "Caràcter",
-            "description" : "Paraula o oració breu que descrigui la natura del símptoma o signe.",
-            "comment" : "Per exemple: el dolor es pot descriure com «persistent», «roent» o «com una descàrrega elèctrica»; el mal de cap pot ser «palpitant» o «constant». Es recomana programar amb una terminologia externa quan sigui possible."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Data/hora de la resolució",
-            "description" : "El moment de la cessació d'aquest episodi del símptoma o signe.",
-            "comment" : "Si «Data/hora de l’aparició» i «Duració» s'utilitzen en sistemes, aquest element de dades es pot calcular o, alternativament, es pot considerar redundant. Encara que les dades parcials estan permeses, la data i hora exactes de la resolució es poden registrar, si fos necessari."
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "Temporització de l’aparició",
-            "description" : "Temporització de l’aparició i desenvolupament del símptoma o signe.",
-            "comment" : "El tipus d’aparició es pot programar amb una terminologia, si així es vol. Per exemple: gradual o abrupte."
-          },
-          "at0163.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0163",
-            "text" : "Observacions",
-            "description" : "Informació addicional sobre un símptoma o signe no recollida en altres caselles."
-          },
-          "at0185.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0185",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0186.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0186",
-            "text" : "Esdeveniment",
-            "description" : "Tipus d’esdeveniment per aquest símptoma o signe."
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "Factor desencadenant",
-            "description" : "Dades sobre els factors específics associats amb el desencadenant del símptoma o signe.",
-            "comment" : "Per exemple: tombar-se provoca cremor d'estómac, o pujar un turó provoca claudicació."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre el símptoma o signe notificat."
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Patró",
-            "description" : "Informació descriptiva sobre el patró del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: el dolor es pot descriure com a constant o intermitent."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Durada de l’episodi",
-            "description" : "La durada d’aquest episodi del símptoma o signe des de l’aparició inicial.",
-            "comment" : "Si la «Data/hora de l’aparició» i la «Data/hora de la resolució» s’utilitzen en sistemes, aquest element de dades es pot calcular, o, alternativament, es pot considerar redundant en aquesta situació. El tipus de dades en text s’utilitza per a registrar els intervals de la duració programada, com «0-7 dies, 1-2 setmanes, 2 setmanes o més»."
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Progressió",
-            "description" : "Descripció de la progressió del símptoma o signe al moment de presentar l’informe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre que múltiples tipus de progressió estiguin separats en una plantilla si així es vol – per exemple, gravetat o freqüència. El Tipus de dades en text s’afegeix com a opció, per a mantenir altres conjunts de valors que no siguin els que estan inclosos en l’arquetip."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Categoria de gravetat",
-            "description" : "Categoria que representi la gravetat general del símptoma o signe.",
-            "comment" : "Definir valors com lleu, moderat o greu de forma que es puguin aplicar a múltiples símptomes o signes i que permetin que múltiples usuaris els interpretin i registrin de forma consistent no és fàcil. Algunes organitzacions amplien més el conjunt de valors amb la inclusió de valors com «Trivial» i «Molt greu», o «Lleu-Moderat» i «Moderat-Greu». Això augmenta la dificultat de les definicions i pot també agreujar els problemes d’exactitud entre els registradors. L’ús de «Mortal» i «Letal» també es considera sovint com a part d’aquest conjunt de valors, encara que, des d’un punt de vista lògic, en realitat pot reflectir el resultat més que la gravetat. Tenint en compte això, continuar amb una llista ben definida, però més breu és preferible, i per això s’ofereix el conjunt lleu/moderat/greu, encara que elegir altre text permet que altres conjunts de valors s’incloguin dins d’aquest element de dades en una plantilla."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Símptoma/Signe",
-            "description" : "Observació notificada d’una alteració física o mental en un pacient."
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Nom del símptoma/signe",
-            "description" : "El nom del símptoma o signe notificat.",
-            "comment" : "Es recomana programar el nom del símptoma amb una terminologia quan sigui possible."
-          }
-        }
+        "nl" : { },
+        "ca" : { }
       },
       "termBindings" : {
         "SNOMED-CT" : {
@@ -8381,7 +7886,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "4CDADBD2921B543F7F6BB42B334CB18F",
+        "PARENT:MD5-CAM-1.0.1" : "D0FD295F81B2BD1EC60C84C986331F15",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -16232,7 +15737,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "63505D48231A413C1E517A30F3F53A4D",
+        "PARENT:MD5-CAM-1.0.1" : "ACC270A416E5CC83F434D45833C039EB",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -16899,443 +16404,10 @@
           }
         },
         "fi" : { },
-        "sv" : {
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Anatomisk position",
-            "description" : "Anatomisk position på kroppen där symtomet eller tecknet rapporterats.",
-            "comment" : "Det här fältet kan repeteras, förekomst 0.. *, för att tillåta att flera anatomiska positioner kan anges separat i en template, om så önskas. Detta möjliggör dokumentation av kliniska användningsfall där ett symtom eller tecken kan förekomma på flera ställen samtidigt eller för att identifiera både start- och slutpunkter för en utstrålande smärta, samtidigt som andra aspekter som svårighetsgrad och varaktighet är identiska.\r\nOm kraven för att registrera anatomiska positioner kan genereras automatiskt av vissa IT-system, eller om dokumentationskraven för lokalisationen är mer komplex, som att ange den relativa lokalisationen, använd då arketyperna CLUSTER.anatomical_location eller CLUSTER.relative_location inom fältet SLOT för \"Strukturerad anatomisk position\" i den här arketypen.\r\n\r\nOm den anatomiska positionen ingår i \"Namnet på symtomet eller tecknet\" genom prekoordinerade koder blir det här fältet överflödigt. \r\nOm den anatomiska positionen beskrivs i fältet SLOT för \"Strukturerad anatomisk position\", är det inte tillåtet att använda detta fält. Dokumentera alltså endast i \"Anatomisk position\" ELLER i \"Strukturerad anatomisk position\", inte i båda fälten.\r\n\r\n"
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Förekomst",
-            "description" : "Förekomsten av det angivna symtomet eller tecknet."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episod debut",
-            "description" : "Debut för denna episod av symtomet eller tecknet.",
-            "comment" : "Även om partiella datum är tillåtna, kan det exakta datumet och tiden för debuten registreras, om så är lämpligt. Om detta symptom eller tecken upplevs för första gången eller återkommer, används detta datum för att representera början av denna episod. Om detta symptom eller tecken pågår kan detta datafält vara överflödigt om det har registrerats tidigare.\r\n\r\n"
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Påverkan",
-            "description" : "Beskrivning av vilken påverkan detta symptom eller tecken medför.",
-            "comment" : "Vid bedömningen av påverkan kan olika faktorer ingå som symtomets svårighetsgrad, varaktighet och frekvens samt typen av påverkan inklusive, men inte begränsat till, funktionell, social och emotionell påverkan. Förekomster av detta datafält är inställt på 0..*, vilket tillåter att flera typer av påverkan kan separeras i en template, om så önskas. Exempel på funktionell påverkan av en hörselnedsättning kan vara: \"Hörselsvårigheter i tyst miljö\", \"Svårigheter att höra TV eller radio\", \"Svårigheter att höra gruppsamtal\" och \"Svårigheter att höra i telefon\". \r\n\r\n"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Upphävande faktor",
-            "description" : "Detaljer om specificerade faktorer som är associerat med att symtom eller tecken försvinner.",
-            "comment" : "Exempelvis att upprätt hållning stoppar halsbrännan eller at en vilopaus upphäver krampsmärta i vaderna (claudicatio)."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Upphörande datum/tid",
-            "description" : "Tidpunkten för denna episod när av symtom eller tecken har upphört.",
-            "comment" : "Om \"Datum och tidpunkt för start\" och \"Varaktighet\" har använts i systemen, kan detta datafält beräknas eller alternativt betraktas som överflödigt. \r\nPartiella datum och tidsuppgifter är tillåtna, men om det är möjligt och lämpligt kan exakt datum och tid registreras för symtomfrihet."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Beskrivning",
-            "description" : "Sammanfattande beskrivning av rapporterat symtom eller tecken."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Episodens längd",
-            "description" : "Varaktigheten av denna episod av symtomet eller tecknet sedan första början.",
-            "comment" : "Om \"Datum/tid för start\" och \"Datum/tid för stopp\" används i IT-system, kan detta datafält beräknas, eller alternativt betraktas som överflödigt i detta scenario. Textdatatypen används för att fånga förinställda varaktighetsintervall som 0-7 dagar, 1-2 veckor, 2 veckor eller mer.\r\n\r\n\r\n"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Stegvis utveckling",
-            "description" : "Beskrivning av den stegvisa utvecklingen av symtom eller tecken vid tidpunkten för rapportering.",
-            "comment" : "Förekomster av detta dataelement är satt till 0..* för att tillåta flera typer av utveckling och kan separeras i en template om så önskas, till exempel svårighetsgrad eller frekvens. Datatypen Text läggs till som ett alternativ för att stödja andra skalor än de som ingår i arketypen.\r\n\r\n\r\n"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Svårighetsgrad",
-            "description" : "Gruppering som ger en övergripande bild av svårighetsgraden av symtom eller tecken.",
-            "comment" : "Att göra en gradering som mild, måttlig eller svår på ett sådant sätt som är tillämpligt på flera symtom eller tecken samt utformas dem så att flera användare kan tolka och registrera dem på ett konsekvent sätt, är inte lätt. Vissa organisationer utökar alternativen ytterligare genom att inkludera fler steg som \"Obetydlig\" och \"Mycket allvarlig\" och/eller \"Mild-måttlig\" och \"Måttlig-Svår\", vilket ökar definitionssvårigheterna och kan också försämra tillförlitligheten mellan olika bedömare. Användning av \"Livshotande\" och \"Dödlig\" betraktas också ofta som en del av denna skala, även om det mer speglar ett resultat snarare än en en svårighetsgrad. Mot denna bakgrund är det att föredra att hålla sig till en kortare men väldefinierad lista som skalan med mild/måttlig/svår erbjuder. Möjligheten kvarstår dock att kunna inkludera ytterligare värden i detta datafält i en template."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Symtom och tecken",
-            "description" : "Rapporterat symtom eller observerat tecken på fysisk eller psykisk påverkan hos en individ."
-          }
-        },
+        "sv" : { },
         "pt-br" : { },
-        "nl" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and onset of the symptom or sign.(en)"
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: onset of another symptom; lying down; or walking up a hill.(en)"
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign.(en)"
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "*Body site(en)",
-            "description" : "*Simple body site where the symptom or sign was reported.(en)",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple body sites to be separated out in a template if desired. This allows for representation of clinical scenarios where a symptom or sign needs to be recorded in multiple locations or identifying both the originating and distal site in pain radiation, but where all of the other attributes such as impact and duration are identical. If the requirements for recording the body site are determined at run-time by the application or require more complex modelling such as relative locations then use the CLUSTER.anatomical_location or CLUSTER.relative_location within the Detailed anatomical location' SLOT in this archetype. \r\nIf the anatomical location is included in the Symptom name via precoordinated codes, this data element becomes redundant. If the anatomical location is recorded using the 'Structured body site' SLOT, then use of this data element is not allowed - record only the simple 'Body site' OR 'Structured body site', but not both.(en)"
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: upright posture; or resting.(en)"
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episodebegin",
-            "description" : "Het begin van deze episode van het symptoom of het teken.",
-            "comment" : "Hoewel gedeeltelijke datums toegestaan zijn, kunnen exacte datum en tijd van het begin worden vastgelegd, indien gepast. Als dit symptoom of teken voor de eerste keer ervaren wordt, of opnieuw optreedt, wordt deze datum gebruikt om het begin van deze episode weer te geven. Als het symptoom of het teken langer bestaat, kan dit dataelement redundant zijn, als het eerder al is vastgelegd."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "*Impact(en)",
-            "description" : "*Description of the impact of this symptom or sign.(en)",
-            "comment" : "*Assessment of impact could consider the severity, duration and frequency of the symptom as well as the type of impact including, but not limited to, functional, social and emotional impact. Occurrences of this data element are set to 0..* to allow multiple types of impact to be separated out in a template if desired. Examples for functional impact from hearing loss may include: 'Difficulty Hearing in Quiet Environment'; 'Difficulty Hearing the TV or Radio'; 'Difficulty Hearing Group Conversation'; and 'Difficulty Hearing on Phone'.(en)"
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "*Description of previous episodes(en)",
-            "description" : "*Narrative description of any or all previous episodes.(en)",
-            "comment" : "*For example: frequency/periodicity - per hour, day, week, month, year; and regularity. May include a comparison to this episode.(en)"
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "*Episode description(en)",
-            "description" : "*Narrative description about the course of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: a text description of the immediate onset of the symptom, activities that worsened or relieved the symptom, whether it is improving or worsening and how it resolved over weeks.(en)"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "*Resolving factor(en)",
-            "description" : "*Details about specified factors that are associated with the resolution of the symptom or sign.(en)",
-            "comment" : "*For example: upright posture stops heartburn; or resting stops claudication.(en)"
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the modifying factor.(en)",
-            "comment" : "*Examples of modifying factor: lying on multiple pillows, eating or administration of a specific medication.(en)"
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "*Nadir(en)",
-            "description" : "*Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact.(en)",
-            "comment" : "*For example: the date when neurological signs in Guillain-Barre disease was at its worst.(en)"
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "*Character(en)",
-            "description" : "*Word or short phrase describing the nature of the symptom or sign.(en)",
-            "comment" : "*For example: pain could be described as 'gnawing', 'burning', or 'like an electric shock'; a headache could be 'throbbing' or 'constant'. Coding with an external terminology is preferred, where possible.(en)"
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "*Resolution date/time(en)",
-            "description" : "*The timing of the cessation of this episode of the symptom or sign.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Duration' are used in systems, this data element may be calculated, or alternatively, considered redundant. While partial dates are permitted, the exact date and time of resolution can be recorded, if appropriate.(en)"
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "*Onset timing(en)",
-            "description" : "*Timing of the onset and development of the symptom or sign.(en)",
-            "comment" : "*The type of the onset can be coded with a terminology, if desired. For example: gradual; or sudden.(en)"
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "*Precipitating factor(en)",
-            "description" : "*Details about specified factors that are associated with the precipitation of the symptom or sign.(en)",
-            "comment" : "*For example: lying down leads to heartburn; or walking up a hill leads to claudication.(en)"
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "*Pattern(en)",
-            "description" : "*Narrative description about the pattern of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: pain could be described as constant or intermittent.(en)"
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "*Episode duration(en)",
-            "description" : "*The duration of this episode of the symptom or sign since initial onset.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Date/time of resolution' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. The text data type is used for recording preset duration intervals such as '0-7 days, 1-2 weeks, 2 weeks or more'.(en)"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Beloop",
-            "description" : "Beloop van het symptoom op het moment van verslaglegging.",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple types of progression to be separated out in a template if desired - for example, severity or frequency. The Text data type is added as an option, to support other value sets than the ones included in the archetype.(en)"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "*Severity category(en)",
-            "description" : "*Category representing the overall severity of the symptom or sign.(en)",
-            "comment" : "*Defining values such as mild, moderate or severe in such a way that is applicable to multiple symptoms or signs plus allows multiple users to interpret and record them consistently is not easy. Some organisations extend the value set further with inclusion of additional values such as 'Trivial' and 'Very severe', and/or 'Mild-Moderate' and 'Moderate-Severe', adds to the definitional difficulty and may also worsen inter-recorder reliability issues. Use of 'Life-threatening' and 'Fatal' is also often considered as part of this value set, although from a pure point of view it may actually reflect an outcome rather than a severity. In view of the above, keeping to a well-defined but smaller list is preferred and so the mild/moderate/severe value set is offered, however the choice of other text allows for other value sets to be included at this data element in a template.(en)"
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Naam van het symptoom",
-            "description" : "De naam van het vastgelegde symptoom",
-            "comment" : "*Symptom name should be coded with a terminology, where possible.(en)"
-          }
-        },
-        "ca" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i l'aparició del símptoma o signe."
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: l'aparició d'altre símptoma; tombar-se, o pujar un turó."
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i la resolució del símptoma o signe."
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Zona del cos",
-            "description" : "Zona particular del cos on s'ha notificat el símptoma o signe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples zones del cos en una plantilla si així es vol. Això permet la representació de situacions clíniques on un símptoma o signe s’hagi de registrar en múltiples ubicacions o per a identificar tant la zona d’origen com la zona distal de la radiació del dolor quan tots els altres aspectes com l’impacte i la duració són idèntics. Si els requisits per a registrar la zona del cos es determinen durant el temps d’execució mitjançant l’aplicació o requereixen un modelatge més complex, com ubicacions relatives, aleshores s’ha d’utilitzar CLUSTER.anatomical_location o CLUSTER.relative_location dins del SLOT «Ubicació anatòmica precisa» d’aquest arquetip.\r\nSi la ubicació anatòmica està inclosa en el Nom del símptoma mitjançant codis precoordinats, aquest element de dades esdevé redundant. Si la ubicació anatòmica es registra utilitzant el SLOT «Zona estructurada del cos», aleshores l’ús d’aquest element de dades no està permès – registrar només la «Zona particular del cos» O la «Zona estructurada del cos», però no ambdues."
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: mantindre una postura dreta o reposar."
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Circumstancialitat",
-            "description" : "Categoria d’aquest episodi per al símptoma o signe identificat."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Aparició de l’episodi",
-            "description" : "L’aparició del símptoma o signe d’aquest episodi.",
-            "comment" : "Encara que les dates parcials estan permeses, la data i hora exactes de l’aparició es poden registrar si fos necessari. Si s’experimenta aquest símptoma o signe per primera vegada o és una reaparició, aquesta data s’utilitza per a representar l’aparició d’aquest episodi. Si aquest símptoma o signe està en curs, aquest element de dades pot ser redundant si s’ha registrat amb anterioritat."
-          },
-          "at0196.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0196",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Impacte",
-            "description" : "Descripció de l'impacte d'aquest símptoma o signe.",
-            "comment" : "L'avaluació de l'impacte pot considerar la severitat, duració i freqüència del símptoma, així com el tipus d'impacte, incloent-hi, però no limitat a l'impacte funcional, social i emocional. Els esdeveniments d'aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples tipus d'impactes en una plantilla si així es vol. Exemples d’un impacte funcional originats per la pèrdua d'escolta poden incloure: «Dificultat per a Escoltar en un Ambient Tranquil», «Dificultat per a Escoltar la Televisió o la Ràdio»; «Dificultat per a Escoltar una Conversació de Grup»; i «Dificultat per a Escoltar quan es parla per Telèfon»."
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "Descripció d'episodis anteriors",
-            "description" : "Informació descriptiva de qualsevol o tots els episodis anterior.",
-            "comment" : "Per exemple: freqüència/periodicitat - per hora, dia, setmana, mes, any; i regularitat. Pot incloure una comparació amb aquest episodi."
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "Descripció de l'episodi",
-            "description" : "Informació descriptiva sobre el curs del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: una descripció d’un text sobre l’aparició immediata del símptoma, activitats que agreujaren o alleugeraren el símptoma, si està millorant o agreujant, i com es resolgué al llarg de les setmanes."
-          },
-          "at0017.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Efecte",
-            "description" : "Efecte percebut del factor de modificació en el símptoma o signe."
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Factor resolutiu",
-            "description" : "Dades sobre els factors específics associats amb la resolució del símptoma o signe.",
-            "comment" : "Per exemple: mantindre una postura dreta deté la cremor d'estómac, o reposar deté la claudicació."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Factor de modificació",
-            "description" : "Dada sobre com un factor específic afecta el símptoma o signe identificat durant aquest episodi."
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Factor",
-            "description" : "Nom del factor de modificació.",
-            "comment" : "Exemples de factors de modificació: gitar-se damunt de múltiples coixins, menjar o l’administració d’una medicació específica."
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "Nadir",
-            "description" : "Data/hora quan un símptoma o signe monofàsic i progressiu arribà a la seva intensitat o impacte funcional màxims.",
-            "comment" : "Per exemple: la data quan els signes neurològics de la malaltia de Guillain-Barré estaven en el moment de major intensitat."
-          },
-          "at0056.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0056",
-            "text" : "Informació",
-            "description" : "Informació descriptiva de l'efecte del factor de modificació en el símptoma o signe."
-          },
-          "at0031.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Nombre dels episodis anteriors",
-            "description" : "El nombre de vegades que aquest símptoma o signe ha ocorregut prèviament."
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "Caràcter",
-            "description" : "Paraula o oració breu que descrigui la natura del símptoma o signe.",
-            "comment" : "Per exemple: el dolor es pot descriure com «persistent», «roent» o «com una descàrrega elèctrica»; el mal de cap pot ser «palpitant» o «constant». Es recomana programar amb una terminologia externa quan sigui possible."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Data/hora de la resolució",
-            "description" : "El moment de la cessació d'aquest episodi del símptoma o signe.",
-            "comment" : "Si «Data/hora de l’aparició» i «Duració» s'utilitzen en sistemes, aquest element de dades es pot calcular o, alternativament, es pot considerar redundant. Encara que les dades parcials estan permeses, la data i hora exactes de la resolució es poden registrar, si fos necessari."
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "Temporització de l’aparició",
-            "description" : "Temporització de l’aparició i desenvolupament del símptoma o signe.",
-            "comment" : "El tipus d’aparició es pot programar amb una terminologia, si així es vol. Per exemple: gradual o abrupte."
-          },
-          "at0163.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0163",
-            "text" : "Observacions",
-            "description" : "Informació addicional sobre un símptoma o signe no recollida en altres caselles."
-          },
-          "at0185.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0185",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0186.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0186",
-            "text" : "Esdeveniment",
-            "description" : "Tipus d’esdeveniment per aquest símptoma o signe."
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "Factor desencadenant",
-            "description" : "Dades sobre els factors específics associats amb el desencadenant del símptoma o signe.",
-            "comment" : "Per exemple: tombar-se provoca cremor d'estómac, o pujar un turó provoca claudicació."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre el símptoma o signe notificat."
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Patró",
-            "description" : "Informació descriptiva sobre el patró del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: el dolor es pot descriure com a constant o intermitent."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Durada de l’episodi",
-            "description" : "La durada d’aquest episodi del símptoma o signe des de l’aparició inicial.",
-            "comment" : "Si la «Data/hora de l’aparició» i la «Data/hora de la resolució» s’utilitzen en sistemes, aquest element de dades es pot calcular, o, alternativament, es pot considerar redundant en aquesta situació. El tipus de dades en text s’utilitza per a registrar els intervals de la duració programada, com «0-7 dies, 1-2 setmanes, 2 setmanes o més»."
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Progressió",
-            "description" : "Descripció de la progressió del símptoma o signe al moment de presentar l’informe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre que múltiples tipus de progressió estiguin separats en una plantilla si així es vol – per exemple, gravetat o freqüència. El Tipus de dades en text s’afegeix com a opció, per a mantenir altres conjunts de valors que no siguin els que estan inclosos en l’arquetip."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Categoria de gravetat",
-            "description" : "Categoria que representi la gravetat general del símptoma o signe.",
-            "comment" : "Definir valors com lleu, moderat o greu de forma que es puguin aplicar a múltiples símptomes o signes i que permetin que múltiples usuaris els interpretin i registrin de forma consistent no és fàcil. Algunes organitzacions amplien més el conjunt de valors amb la inclusió de valors com «Trivial» i «Molt greu», o «Lleu-Moderat» i «Moderat-Greu». Això augmenta la dificultat de les definicions i pot també agreujar els problemes d’exactitud entre els registradors. L’ús de «Mortal» i «Letal» també es considera sovint com a part d’aquest conjunt de valors, encara que, des d’un punt de vista lògic, en realitat pot reflectir el resultat més que la gravetat. Tenint en compte això, continuar amb una llista ben definida, però més breu és preferible, i per això s’ofereix el conjunt lleu/moderat/greu, encara que elegir altre text permet que altres conjunts de valors s’incloguin dins d’aquest element de dades en una plantilla."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Símptoma/Signe",
-            "description" : "Observació notificada d’una alteració física o mental en un pacient."
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Nom del símptoma/signe",
-            "description" : "El nom del símptoma o signe notificat.",
-            "comment" : "Es recomana programar el nom del símptoma amb una terminologia quan sigui possible."
-          }
-        }
+        "nl" : { },
+        "ca" : { }
       },
       "termBindings" : {
         "SNOMED-CT" : {
@@ -17485,7 +16557,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "4CDADBD2921B543F7F6BB42B334CB18F",
+        "PARENT:MD5-CAM-1.0.1" : "D0FD295F81B2BD1EC60C84C986331F15",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -19177,7 +18249,7 @@
         "original_publisher" : "openEHR Foundation",
         "custodian_namespace" : "org.openehr",
         "MD5-CAM-1.0.1" : "431c74b4364223a736fe23d2b494b51a",
-        "PARENT:MD5-CAM-1.0.1" : "36AB7D4555C1BE62F46628C1AF3E79A3"
+        "PARENT:MD5-CAM-1.0.1" : "808AFCC062571B42A5906F63A364C731"
       },
       "details" : {
         "de" : {
@@ -19577,47 +18649,6 @@
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
-              "nodeId" : "at0080.1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "nodeId" : "at0081.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_CODED_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ {
-                    "@type" : "C_ATTRIBUTE",
-                    "rmAttributeName" : "defining_code",
-                    "children" : [ {
-                      "@type" : "C_TERMINOLOGY_CODE",
-                      "rmTypeName" : "TERMINOLOGY_CODE",
-                      "occurrences" : "0..1",
-                      "terminologyId" : {
-                        "value" : "SNOMED-CT"
-                      },
-                      "constraint" : [ ],
-                      "selectedTerminologies" : [ "SNOMED-CT" ],
-                      "includedExternalTerminologyCodes" : [ {
-                        "terminologyId" : "SNOMED-CT",
-                        "code" : "55342001",
-                        "value" : "Neoplastisk sykdom"
-                      } ]
-                    } ]
-                  } ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..0",
               "nodeId" : "at0072.1",
               "attributes" : [ ],
               "attributeTuples" : [ ]
@@ -19974,13 +19005,6 @@
             "text" : "Årsak",
             "description" : "En årsak, kjede av årsaker til, eller hendelsesforløp forut for problemet eller diagnosen.",
             "comment" : "Designkommentar:\nDenne er brukt i Sarkom til å si noe om sykdommen er stråleindusert. \n1340012009 - Stråleindusert.\nOm det er andre årsaker man trenger bør denne kodes med SNOMED-CT.\n\n"
-          },
-          "at0081.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0081.1",
-            "text" : "Kategori",
-            "description" : "En overordnet gruppering for problemet eller diagnosen som er identifisert i  \"Problem-/diagnosenavn\".",
-            "comment" : "Designkommentar: Designkommentar_\nDenne skal ikke vises i skjermbildet, men settes skjult slik at man får et element for å kategorisere neoplastiske sykdommer."
           }
         },
         "sv" : {
@@ -20192,20 +19216,6 @@
             "text" : "(Synthesized)",
             "code" : "ac0.7",
             "description" : ""
-          },
-          "at0043.6" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
-          },
-          "at0043.5" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
           },
           "at0000.1" : {
             "@type" : "ARCHETYPE_TERM",
@@ -26622,7 +25632,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "63505D48231A413C1E517A30F3F53A4D",
+        "PARENT:MD5-CAM-1.0.1" : "ACC270A416E5CC83F434D45833C039EB",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -27289,443 +26299,10 @@
           }
         },
         "fi" : { },
-        "sv" : {
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Anatomisk position",
-            "description" : "Anatomisk position på kroppen där symtomet eller tecknet rapporterats.",
-            "comment" : "Det här fältet kan repeteras, förekomst 0.. *, för att tillåta att flera anatomiska positioner kan anges separat i en template, om så önskas. Detta möjliggör dokumentation av kliniska användningsfall där ett symtom eller tecken kan förekomma på flera ställen samtidigt eller för att identifiera både start- och slutpunkter för en utstrålande smärta, samtidigt som andra aspekter som svårighetsgrad och varaktighet är identiska.\r\nOm kraven för att registrera anatomiska positioner kan genereras automatiskt av vissa IT-system, eller om dokumentationskraven för lokalisationen är mer komplex, som att ange den relativa lokalisationen, använd då arketyperna CLUSTER.anatomical_location eller CLUSTER.relative_location inom fältet SLOT för \"Strukturerad anatomisk position\" i den här arketypen.\r\n\r\nOm den anatomiska positionen ingår i \"Namnet på symtomet eller tecknet\" genom prekoordinerade koder blir det här fältet överflödigt. \r\nOm den anatomiska positionen beskrivs i fältet SLOT för \"Strukturerad anatomisk position\", är det inte tillåtet att använda detta fält. Dokumentera alltså endast i \"Anatomisk position\" ELLER i \"Strukturerad anatomisk position\", inte i båda fälten.\r\n\r\n"
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Förekomst",
-            "description" : "Förekomsten av det angivna symtomet eller tecknet."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episod debut",
-            "description" : "Debut för denna episod av symtomet eller tecknet.",
-            "comment" : "Även om partiella datum är tillåtna, kan det exakta datumet och tiden för debuten registreras, om så är lämpligt. Om detta symptom eller tecken upplevs för första gången eller återkommer, används detta datum för att representera början av denna episod. Om detta symptom eller tecken pågår kan detta datafält vara överflödigt om det har registrerats tidigare.\r\n\r\n"
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Påverkan",
-            "description" : "Beskrivning av vilken påverkan detta symptom eller tecken medför.",
-            "comment" : "Vid bedömningen av påverkan kan olika faktorer ingå som symtomets svårighetsgrad, varaktighet och frekvens samt typen av påverkan inklusive, men inte begränsat till, funktionell, social och emotionell påverkan. Förekomster av detta datafält är inställt på 0..*, vilket tillåter att flera typer av påverkan kan separeras i en template, om så önskas. Exempel på funktionell påverkan av en hörselnedsättning kan vara: \"Hörselsvårigheter i tyst miljö\", \"Svårigheter att höra TV eller radio\", \"Svårigheter att höra gruppsamtal\" och \"Svårigheter att höra i telefon\". \r\n\r\n"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Upphävande faktor",
-            "description" : "Detaljer om specificerade faktorer som är associerat med att symtom eller tecken försvinner.",
-            "comment" : "Exempelvis att upprätt hållning stoppar halsbrännan eller at en vilopaus upphäver krampsmärta i vaderna (claudicatio)."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Upphörande datum/tid",
-            "description" : "Tidpunkten för denna episod när av symtom eller tecken har upphört.",
-            "comment" : "Om \"Datum och tidpunkt för start\" och \"Varaktighet\" har använts i systemen, kan detta datafält beräknas eller alternativt betraktas som överflödigt. \r\nPartiella datum och tidsuppgifter är tillåtna, men om det är möjligt och lämpligt kan exakt datum och tid registreras för symtomfrihet."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Beskrivning",
-            "description" : "Sammanfattande beskrivning av rapporterat symtom eller tecken."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Episodens längd",
-            "description" : "Varaktigheten av denna episod av symtomet eller tecknet sedan första början.",
-            "comment" : "Om \"Datum/tid för start\" och \"Datum/tid för stopp\" används i IT-system, kan detta datafält beräknas, eller alternativt betraktas som överflödigt i detta scenario. Textdatatypen används för att fånga förinställda varaktighetsintervall som 0-7 dagar, 1-2 veckor, 2 veckor eller mer.\r\n\r\n\r\n"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Stegvis utveckling",
-            "description" : "Beskrivning av den stegvisa utvecklingen av symtom eller tecken vid tidpunkten för rapportering.",
-            "comment" : "Förekomster av detta dataelement är satt till 0..* för att tillåta flera typer av utveckling och kan separeras i en template om så önskas, till exempel svårighetsgrad eller frekvens. Datatypen Text läggs till som ett alternativ för att stödja andra skalor än de som ingår i arketypen.\r\n\r\n\r\n"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Svårighetsgrad",
-            "description" : "Gruppering som ger en övergripande bild av svårighetsgraden av symtom eller tecken.",
-            "comment" : "Att göra en gradering som mild, måttlig eller svår på ett sådant sätt som är tillämpligt på flera symtom eller tecken samt utformas dem så att flera användare kan tolka och registrera dem på ett konsekvent sätt, är inte lätt. Vissa organisationer utökar alternativen ytterligare genom att inkludera fler steg som \"Obetydlig\" och \"Mycket allvarlig\" och/eller \"Mild-måttlig\" och \"Måttlig-Svår\", vilket ökar definitionssvårigheterna och kan också försämra tillförlitligheten mellan olika bedömare. Användning av \"Livshotande\" och \"Dödlig\" betraktas också ofta som en del av denna skala, även om det mer speglar ett resultat snarare än en en svårighetsgrad. Mot denna bakgrund är det att föredra att hålla sig till en kortare men väldefinierad lista som skalan med mild/måttlig/svår erbjuder. Möjligheten kvarstår dock att kunna inkludera ytterligare värden i detta datafält i en template."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Symtom och tecken",
-            "description" : "Rapporterat symtom eller observerat tecken på fysisk eller psykisk påverkan hos en individ."
-          }
-        },
+        "sv" : { },
         "pt-br" : { },
-        "nl" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and onset of the symptom or sign.(en)"
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: onset of another symptom; lying down; or walking up a hill.(en)"
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "*Time interval(en)",
-            "description" : "*The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign.(en)"
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "*Body site(en)",
-            "description" : "*Simple body site where the symptom or sign was reported.(en)",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple body sites to be separated out in a template if desired. This allows for representation of clinical scenarios where a symptom or sign needs to be recorded in multiple locations or identifying both the originating and distal site in pain radiation, but where all of the other attributes such as impact and duration are identical. If the requirements for recording the body site are determined at run-time by the application or require more complex modelling such as relative locations then use the CLUSTER.anatomical_location or CLUSTER.relative_location within the Detailed anatomical location' SLOT in this archetype. \r\nIf the anatomical location is included in the Symptom name via precoordinated codes, this data element becomes redundant. If the anatomical location is recorded using the 'Structured body site' SLOT, then use of this data element is not allowed - record only the simple 'Body site' OR 'Structured body site', but not both.(en)"
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the health event, symptom, reported sign or other factor.(en)",
-            "comment" : "*For example: upright posture; or resting.(en)"
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Episodebegin",
-            "description" : "Het begin van deze episode van het symptoom of het teken.",
-            "comment" : "Hoewel gedeeltelijke datums toegestaan zijn, kunnen exacte datum en tijd van het begin worden vastgelegd, indien gepast. Als dit symptoom of teken voor de eerste keer ervaren wordt, of opnieuw optreedt, wordt deze datum gebruikt om het begin van deze episode weer te geven. Als het symptoom of het teken langer bestaat, kan dit dataelement redundant zijn, als het eerder al is vastgelegd."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "*Impact(en)",
-            "description" : "*Description of the impact of this symptom or sign.(en)",
-            "comment" : "*Assessment of impact could consider the severity, duration and frequency of the symptom as well as the type of impact including, but not limited to, functional, social and emotional impact. Occurrences of this data element are set to 0..* to allow multiple types of impact to be separated out in a template if desired. Examples for functional impact from hearing loss may include: 'Difficulty Hearing in Quiet Environment'; 'Difficulty Hearing the TV or Radio'; 'Difficulty Hearing Group Conversation'; and 'Difficulty Hearing on Phone'.(en)"
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "*Description of previous episodes(en)",
-            "description" : "*Narrative description of any or all previous episodes.(en)",
-            "comment" : "*For example: frequency/periodicity - per hour, day, week, month, year; and regularity. May include a comparison to this episode.(en)"
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "*Episode description(en)",
-            "description" : "*Narrative description about the course of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: a text description of the immediate onset of the symptom, activities that worsened or relieved the symptom, whether it is improving or worsening and how it resolved over weeks.(en)"
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "*Resolving factor(en)",
-            "description" : "*Details about specified factors that are associated with the resolution of the symptom or sign.(en)",
-            "comment" : "*For example: upright posture stops heartburn; or resting stops claudication.(en)"
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "*Factor(en)",
-            "description" : "*Name of the modifying factor.(en)",
-            "comment" : "*Examples of modifying factor: lying on multiple pillows, eating or administration of a specific medication.(en)"
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "*Nadir(en)",
-            "description" : "*Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact.(en)",
-            "comment" : "*For example: the date when neurological signs in Guillain-Barre disease was at its worst.(en)"
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "*Character(en)",
-            "description" : "*Word or short phrase describing the nature of the symptom or sign.(en)",
-            "comment" : "*For example: pain could be described as 'gnawing', 'burning', or 'like an electric shock'; a headache could be 'throbbing' or 'constant'. Coding with an external terminology is preferred, where possible.(en)"
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "*Resolution date/time(en)",
-            "description" : "*The timing of the cessation of this episode of the symptom or sign.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Duration' are used in systems, this data element may be calculated, or alternatively, considered redundant. While partial dates are permitted, the exact date and time of resolution can be recorded, if appropriate.(en)"
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "*Onset timing(en)",
-            "description" : "*Timing of the onset and development of the symptom or sign.(en)",
-            "comment" : "*The type of the onset can be coded with a terminology, if desired. For example: gradual; or sudden.(en)"
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "*Precipitating factor(en)",
-            "description" : "*Details about specified factors that are associated with the precipitation of the symptom or sign.(en)",
-            "comment" : "*For example: lying down leads to heartburn; or walking up a hill leads to claudication.(en)"
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "*Pattern(en)",
-            "description" : "*Narrative description about the pattern of the symptom or sign during this episode.(en)",
-            "comment" : "*For example: pain could be described as constant or intermittent.(en)"
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "*Episode duration(en)",
-            "description" : "*The duration of this episode of the symptom or sign since initial onset.(en)",
-            "comment" : "*If 'Date/time of onset' and 'Date/time of resolution' are used in systems, this data element may be calculated, or alternatively, be considered redundant in this scenario. The text data type is used for recording preset duration intervals such as '0-7 days, 1-2 weeks, 2 weeks or more'.(en)"
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Beloop",
-            "description" : "Beloop van het symptoom op het moment van verslaglegging.",
-            "comment" : "*Occurrences of this data element are set to 0..* to allow multiple types of progression to be separated out in a template if desired - for example, severity or frequency. The Text data type is added as an option, to support other value sets than the ones included in the archetype.(en)"
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "*Severity category(en)",
-            "description" : "*Category representing the overall severity of the symptom or sign.(en)",
-            "comment" : "*Defining values such as mild, moderate or severe in such a way that is applicable to multiple symptoms or signs plus allows multiple users to interpret and record them consistently is not easy. Some organisations extend the value set further with inclusion of additional values such as 'Trivial' and 'Very severe', and/or 'Mild-Moderate' and 'Moderate-Severe', adds to the definitional difficulty and may also worsen inter-recorder reliability issues. Use of 'Life-threatening' and 'Fatal' is also often considered as part of this value set, although from a pure point of view it may actually reflect an outcome rather than a severity. In view of the above, keeping to a well-defined but smaller list is preferred and so the mild/moderate/severe value set is offered, however the choice of other text allows for other value sets to be included at this data element in a template.(en)"
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Naam van het symptoom",
-            "description" : "De naam van het vastgelegde symptoom",
-            "comment" : "*Symptom name should be coded with a terminology, where possible.(en)"
-          }
-        },
-        "ca" : {
-          "at0171.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0171",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i l'aparició del símptoma o signe."
-          },
-          "at0170.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0170",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: l'aparició d'altre símptoma; tombar-se, o pujar un turó."
-          },
-          "at0195.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0195",
-            "text" : "Interval de temps",
-            "description" : "Interval de temps entre l'esdeveniment o l'aparició del factor i la resolució del símptoma o signe."
-          },
-          "at0151.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0151",
-            "text" : "Zona del cos",
-            "description" : "Zona particular del cos on s'ha notificat el símptoma o signe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples zones del cos en una plantilla si així es vol. Això permet la representació de situacions clíniques on un símptoma o signe s’hagi de registrar en múltiples ubicacions o per a identificar tant la zona d’origen com la zona distal de la radiació del dolor quan tots els altres aspectes com l’impacte i la duració són idèntics. Si els requisits per a registrar la zona del cos es determinen durant el temps d’execució mitjançant l’aplicació o requereixen un modelatge més complex, com ubicacions relatives, aleshores s’ha d’utilitzar CLUSTER.anatomical_location o CLUSTER.relative_location dins del SLOT «Ubicació anatòmica precisa» d’aquest arquetip.\r\nSi la ubicació anatòmica està inclosa en el Nom del símptoma mitjançant codis precoordinats, aquest element de dades esdevé redundant. Si la ubicació anatòmica es registra utilitzant el SLOT «Zona estructurada del cos», aleshores l’ús d’aquest element de dades no està permès – registrar només la «Zona particular del cos» O la «Zona estructurada del cos», però no ambdues."
-          },
-          "at0193.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0193",
-            "text" : "Factor",
-            "description" : "Nom de l'esdeveniment sanitari, símptoma, signe notificat o altre factor.",
-            "comment" : "Per exemple: mantindre una postura dreta o reposar."
-          },
-          "at0175.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0175",
-            "text" : "Circumstancialitat",
-            "description" : "Categoria d’aquest episodi per al símptoma o signe identificat."
-          },
-          "at0152.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0152",
-            "text" : "Aparició de l’episodi",
-            "description" : "L’aparició del símptoma o signe d’aquest episodi.",
-            "comment" : "Encara que les dates parcials estan permeses, la data i hora exactes de l’aparició es poden registrar si fos necessari. Si s’experimenta aquest símptoma o signe per primera vegada o és una reaparició, aquesta data s’utilitza per a representar l’aparició d’aquest episodi. Si aquest símptoma o signe està en curs, aquest element de dades pot ser redundant si s’ha registrat amb anterioritat."
-          },
-          "at0196.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0196",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0155.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0155",
-            "text" : "Impacte",
-            "description" : "Descripció de l'impacte d'aquest símptoma o signe.",
-            "comment" : "L'avaluació de l'impacte pot considerar la severitat, duració i freqüència del símptoma, així com el tipus d'impacte, incloent-hi, però no limitat a l'impacte funcional, social i emocional. Els esdeveniments d'aquest element de dades estan configurats en 0..* per a permetre la separació de múltiples tipus d'impactes en una plantilla si així es vol. Exemples d’un impacte funcional originats per la pèrdua d'escolta poden incloure: «Dificultat per a Escoltar en un Ambient Tranquil», «Dificultat per a Escoltar la Televisió o la Ràdio»; «Dificultat per a Escoltar una Conversació de Grup»; i «Dificultat per a Escoltar quan es parla per Telèfon»."
-          },
-          "at0057.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0057",
-            "text" : "Descripció d'episodis anteriors",
-            "description" : "Informació descriptiva de qualsevol o tots els episodis anterior.",
-            "comment" : "Per exemple: freqüència/periodicitat - per hora, dia, setmana, mes, any; i regularitat. Pot incloure una comparació amb aquest episodi."
-          },
-          "at0037.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0037",
-            "text" : "Descripció de l'episodi",
-            "description" : "Informació descriptiva sobre el curs del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: una descripció d’un text sobre l’aparició immediata del símptoma, activitats que agreujaren o alleugeraren el símptoma, si està millorant o agreujant, i com es resolgué al llarg de les setmanes."
-          },
-          "at0017.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0017",
-            "text" : "Efecte",
-            "description" : "Efecte percebut del factor de modificació en el símptoma o signe."
-          },
-          "at0190.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0190",
-            "text" : "Factor resolutiu",
-            "description" : "Dades sobre els factors específics associats amb la resolució del símptoma o signe.",
-            "comment" : "Per exemple: mantindre una postura dreta deté la cremor d'estómac, o reposar deté la claudicació."
-          },
-          "at0018.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0018",
-            "text" : "Factor de modificació",
-            "description" : "Dada sobre com un factor específic afecta el símptoma o signe identificat durant aquest episodi."
-          },
-          "at0019.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0019",
-            "text" : "Factor",
-            "description" : "Nom del factor de modificació.",
-            "comment" : "Exemples de factors de modificació: gitar-se damunt de múltiples coixins, menjar o l’administració d’una medicació específica."
-          },
-          "at0200.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0200",
-            "text" : "Nadir",
-            "description" : "Data/hora quan un símptoma o signe monofàsic i progressiu arribà a la seva intensitat o impacte funcional màxims.",
-            "comment" : "Per exemple: la data quan els signes neurològics de la malaltia de Guillain-Barré estaven en el moment de major intensitat."
-          },
-          "at0056.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0056",
-            "text" : "Informació",
-            "description" : "Informació descriptiva de l'efecte del factor de modificació en el símptoma o signe."
-          },
-          "at0031.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0031",
-            "text" : "Nombre dels episodis anteriors",
-            "description" : "El nombre de vegades que aquest símptoma o signe ha ocorregut prèviament."
-          },
-          "at0189.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0189",
-            "text" : "Caràcter",
-            "description" : "Paraula o oració breu que descrigui la natura del símptoma o signe.",
-            "comment" : "Per exemple: el dolor es pot descriure com «persistent», «roent» o «com una descàrrega elèctrica»; el mal de cap pot ser «palpitant» o «constant». Es recomana programar amb una terminologia externa quan sigui possible."
-          },
-          "at0161.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0161",
-            "text" : "Data/hora de la resolució",
-            "description" : "El moment de la cessació d'aquest episodi del símptoma o signe.",
-            "comment" : "Si «Data/hora de l’aparició» i «Duració» s'utilitzen en sistemes, aquest element de dades es pot calcular o, alternativament, es pot considerar redundant. Encara que les dades parcials estan permeses, la data i hora exactes de la resolució es poden registrar, si fos necessari."
-          },
-          "at0164.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0164",
-            "text" : "Temporització de l’aparició",
-            "description" : "Temporització de l’aparició i desenvolupament del símptoma o signe.",
-            "comment" : "El tipus d’aparició es pot programar amb una terminologia, si així es vol. Per exemple: gradual o abrupte."
-          },
-          "at0163.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0163",
-            "text" : "Observacions",
-            "description" : "Informació addicional sobre un símptoma o signe no recollida en altres caselles."
-          },
-          "at0185.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0185",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre l'efecte del factor en el símptoma o signe identificat."
-          },
-          "at0186.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0186",
-            "text" : "Esdeveniment",
-            "description" : "Tipus d’esdeveniment per aquest símptoma o signe."
-          },
-          "at0165.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0165",
-            "text" : "Factor desencadenant",
-            "description" : "Dades sobre els factors específics associats amb el desencadenant del símptoma o signe.",
-            "comment" : "Per exemple: tombar-se provoca cremor d'estómac, o pujar un turó provoca claudicació."
-          },
-          "at0002.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0002",
-            "text" : "Informació",
-            "description" : "Informació descriptiva sobre el símptoma o signe notificat."
-          },
-          "at0003.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0003",
-            "text" : "Patró",
-            "description" : "Informació descriptiva sobre el patró del símptoma o signe durant aquest episodi.",
-            "comment" : "Per exemple: el dolor es pot descriure com a constant o intermitent."
-          },
-          "at0028.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0028",
-            "text" : "Durada de l’episodi",
-            "description" : "La durada d’aquest episodi del símptoma o signe des de l’aparició inicial.",
-            "comment" : "Si la «Data/hora de l’aparició» i la «Data/hora de la resolució» s’utilitzen en sistemes, aquest element de dades es pot calcular, o, alternativament, es pot considerar redundant en aquesta situació. El tipus de dades en text s’utilitza per a registrar els intervals de la duració programada, com «0-7 dies, 1-2 setmanes, 2 setmanes o més»."
-          },
-          "at0180.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0180",
-            "text" : "Progressió",
-            "description" : "Descripció de la progressió del símptoma o signe al moment de presentar l’informe.",
-            "comment" : "Esdeveniments d’aquest element de dades estan configurats en 0..* per a permetre que múltiples tipus de progressió estiguin separats en una plantilla si així es vol – per exemple, gravetat o freqüència. El Tipus de dades en text s’afegeix com a opció, per a mantenir altres conjunts de valors que no siguin els que estan inclosos en l’arquetip."
-          },
-          "at0021.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0021",
-            "text" : "Categoria de gravetat",
-            "description" : "Categoria que representi la gravetat general del símptoma o signe.",
-            "comment" : "Definir valors com lleu, moderat o greu de forma que es puguin aplicar a múltiples símptomes o signes i que permetin que múltiples usuaris els interpretin i registrin de forma consistent no és fàcil. Algunes organitzacions amplien més el conjunt de valors amb la inclusió de valors com «Trivial» i «Molt greu», o «Lleu-Moderat» i «Moderat-Greu». Això augmenta la dificultat de les definicions i pot també agreujar els problemes d’exactitud entre els registradors. L’ús de «Mortal» i «Letal» també es considera sovint com a part d’aquest conjunt de valors, encara que, des d’un punt de vista lògic, en realitat pot reflectir el resultat més que la gravetat. Tenint en compte això, continuar amb una llista ben definida, però més breu és preferible, i per això s’ofereix el conjunt lleu/moderat/greu, encara que elegir altre text permet que altres conjunts de valors s’incloguin dins d’aquest element de dades en una plantilla."
-          },
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000",
-            "text" : "Símptoma/Signe",
-            "description" : "Observació notificada d’una alteració física o mental en un pacient."
-          },
-          "at0001.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0001",
-            "text" : "Nom del símptoma/signe",
-            "description" : "El nom del símptoma o signe notificat.",
-            "comment" : "Es recomana programar el nom del símptoma amb una terminologia quan sigui possible."
-          }
-        }
+        "nl" : { },
+        "ca" : { }
       },
       "termBindings" : {
         "SNOMED-CT" : {
@@ -27875,7 +26452,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "4CDADBD2921B543F7F6BB42B334CB18F",
+        "PARENT:MD5-CAM-1.0.1" : "D0FD295F81B2BD1EC60C84C986331F15",
         "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
       },
       "details" : {
@@ -29567,7 +28144,7 @@
         "original_publisher" : "openEHR Foundation",
         "custodian_namespace" : "org.openehr",
         "MD5-CAM-1.0.1" : "431c74b4364223a736fe23d2b494b51a",
-        "PARENT:MD5-CAM-1.0.1" : "36AB7D4555C1BE62F46628C1AF3E79A3"
+        "PARENT:MD5-CAM-1.0.1" : "808AFCC062571B42A5906F63A364C731"
       },
       "details" : {
         "de" : {
@@ -29967,47 +28544,6 @@
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
-              "nodeId" : "at0080.1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "nodeId" : "at0081.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_CODED_TEXT",
-                  "occurrences" : "1..1",
-                  "attributes" : [ {
-                    "@type" : "C_ATTRIBUTE",
-                    "rmAttributeName" : "defining_code",
-                    "children" : [ {
-                      "@type" : "C_TERMINOLOGY_CODE",
-                      "rmTypeName" : "TERMINOLOGY_CODE",
-                      "occurrences" : "0..1",
-                      "terminologyId" : {
-                        "value" : "SNOMED-CT"
-                      },
-                      "constraint" : [ ],
-                      "selectedTerminologies" : [ "SNOMED-CT" ],
-                      "includedExternalTerminologyCodes" : [ {
-                        "terminologyId" : "SNOMED-CT",
-                        "code" : "55342001",
-                        "value" : "Neoplastisk sykdom"
-                      } ]
-                    } ]
-                  } ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "ELEMENT",
-              "occurrences" : "0..0",
               "nodeId" : "at0072.1",
               "attributes" : [ ],
               "attributeTuples" : [ ]
@@ -30363,13 +28899,6 @@
             "text" : "*(Synthesized) (en)",
             "code" : "ac0.9",
             "description" : ""
-          },
-          "at0081.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0081.1",
-            "text" : "Kategori",
-            "description" : "En overordnet gruppering for problemet eller diagnosen som er identifisert i  \"Problem-/diagnosenavn\".",
-            "comment" : "Designkommentar:\nVed utredning :\n-Neoplastisk sykdom settes som Problem/diagnose-navn i Problem/diagnose arketypen. (55342001 -Neoplastisk sykdom) \n-Problem /diagnose - elementet Sykdomskategori i arketypen problem_qualifier.v2 (Problem/Diagnosis qualifier)  settes til neoplastisk sykdom.  \n-ICD-10 diagnose fylles ut i clusterarketypen for diagnose utviklet av DIPS (problem_diagnosis_dips.v1)"
           }
         },
         "sv" : {
@@ -30576,20 +29105,6 @@
           }
         },
         "zh-cn" : {
-          "at0043.6" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
-          },
-          "at0043.5" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0043",
-            "text" : "Specific details",
-            "description" : "Details that are additionally required to record as unique attributes of this problem or diagnosis.",
-            "comment" : "May include structured detail about the grading or staging of the diagnosis; diagnostic criteria, classification criteria or formal severity assessments such as Common Terminology Criteria for Adverse Events."
-          },
           "at0000.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0000",
